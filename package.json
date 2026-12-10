@@ -32,20 +32,20 @@
   "dependencies": {
     "@dnd-kit/core": "^6.3.1",
     "@dnd-kit/sortable": "^10.0.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "daisyui": "^5.7.47",
-    "react": "~19.3.0",
-    "react-dom": "~19.3.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "daisyui": "^5.8.3",
+    "react": "~19.3.1",
+    "react-dom": "~19.3.1",
     "tailwindcss": "^4.1.17"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
-    "@playwright/test": "^1.63.0",
+    "@playwright/test": "^1.65.2",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.3.3",
-    "@types/chrome": "^0.3.4",
+    "@types/chrome": "^0.3.10",
     "@types/node": "^22.20.5",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@types/tmp": "^0.2.6",
     "@vitest/coverage-v8": "^4.1.12",
@@ -55,12 +55,12 @@
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^16.5.0",
-    "happy-dom": "^20.14.5",
-    "prettier": "^3.9.9",
+    "happy-dom": "^20.14.6",
+    "prettier": "^3.10.2",
     "tmp": "^0.2.5",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.71.1",
+    "typescript-eslint": "^8.74.0",
     "vitest": "^4.1.11",
-    "wxt": "^0.21.4"
+    "wxt": "^0.21.5"
   }
 }
