@@ -55,7 +55,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react": "^7.37.5",
     "globals": "^16.5.0",
-    "happy-dom": "^20.14.6",
+    "happy-dom": "^21.0.4",
     "prettier": "^3.10.3",
     "tmp": "^0.2.5",
     "typescript": "^5.9.3",
